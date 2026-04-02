@@ -1,0 +1,73 @@
+.page-center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1.25rem;
+  min-height: 100vh;
+  background: #f7f9fc;
+}
+
+.auth-header {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.college-logo {
+  width: 110px;
+  height: auto;
+  margin-bottom: 0.5rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.auth-form {
+  width: 100%;
+  max-width: 380px;
+  background: #fff;
+  padding: 1.35rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 22px rgba(0,0,0,0.08);
+}
+
+.auth-form label {
+  margin-top: 0.85rem;
+  display: block;
+  font-weight: 600;
+  color: #333;
+}
+
+.auth-form input {
+  width: 100%;
+  padding: 0.65rem 0.75rem;
+  margin-top: 0.35rem;
+  border: 1px solid #d5dade;
+  border-radius: 8px;
+}
+
+.btn-primary {
+  width: 100%;
+  margin-top: 1rem;
+  padding: 0.75rem;
+  border: none;
+  background: #3467fe;
+  color: #fff;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn-google {
+  width: 100%;
+  margin-top: 0.7rem;
+  padding: 0.72rem;
+  border: 1px solid #dadce0;
+  border-radius: 8px;
+  background: #fff;
+  color: #444;
+  cursor: pointer;
+}
+
+.error {
+  margin-top: 0.85rem;
+  color: #c12b2b;
+  font-size: 0.92rem;
+}
